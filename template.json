@@ -1,0 +1,38 @@
+{
+	"name": "Hono + ORPC + Better Auth Template",
+	"description": "Template moderne avec Hono, ORPC, Better Auth, Drizzle ORM et Bun",
+	"variables": {
+		"PROJECT_NAME": {
+			"description": "Nom du projet (kebab-case)",
+			"default": "my-hono-app",
+			"pattern": "^[a-z0-9-]+$"
+		},
+		"PROJECT_TITLE": {
+			"description": "Titre du projet (affiché dans l'API)",
+			"default": "Mon API Hono"
+		},
+		"PROJECT_DESCRIPTION": {
+			"description": "Description du projet",
+			"default": "API moderne avec Hono, ORPC et Better Auth"
+		}
+	},
+	"files": {
+		"package.json": {
+			"replace": {
+				"{{PROJECT_NAME}}": "{{PROJECT_NAME}}"
+			}
+		},
+		"apps/server/src/index.ts": {
+			"replace": {
+				"{{PROJECT_TITLE}}": "{{PROJECT_TITLE}}"
+			}
+		},
+		"README.md": {
+			"replace": {
+				"{{PROJECT_NAME}}": "{{PROJECT_NAME}}",
+				"{{PROJECT_TITLE}}": "{{PROJECT_TITLE}}",
+				"{{PROJECT_DESCRIPTION}}": "{{PROJECT_DESCRIPTION}}"
+			}
+		}
+	}
+}

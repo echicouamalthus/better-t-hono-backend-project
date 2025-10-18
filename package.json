@@ -1,21 +1,29 @@
 {
-  "name": "test-hono-better-t-app",
-  "private": true,
-  "workspaces": [
-    "apps/*",
-    "packages/*"
-  ],
-  "scripts": {
-    "dev": "bun run --filter '*' dev",
-    "build": "bun run --filter '*' build",
-    "check-types": "bun run --filter '*' check-types",
-    "dev:native": "bun run --filter native dev",
-    "dev:web": "bun run --filter web dev",
-    "dev:server": "bun run --filter server dev",
-    "db:push": "bun run --filter server db:push",
-    "db:studio": "bun run --filter server db:studio",
-    "db:generate": "bun run --filter server db:generate",
-    "db:migrate": "bun run --filter server db:migrate"
-  },
-  "packageManager": "bun@1.2.8"
+	"name": "{{PROJECT_NAME}}",
+	"private": true,
+	"workspaces": [
+		"apps/*",
+		"packages/*"
+	],
+	"scripts": {
+		"dev": "bun run --filter '*' dev",
+		"build": "bun run --filter '*' build",
+		"check-types": "bun run --filter '*' check-types",
+		"dev:native": "bun run --filter native dev",
+		"dev:web": "bun run --filter web dev",
+		"dev:server": "bun run --filter server dev",
+		"db:push": "bun run --filter server db:push",
+		"db:studio": "bun run --filter server db:studio",
+		"db:generate": "bun run --filter server db:generate",
+		"db:migrate": "bun run --filter server db:migrate",
+		"postinstall": "node scripts/post-install.js",
+		"create-project": "node scripts/create-project.js",
+		"update-packages": "node scripts/update-packages.js",
+		"setup-github": "node scripts/setup-github.js"
+	},
+	"packageManager": "bun@1.2.8",
+	"dependencies": {
+		"@hono/node-server": "^1.19.5",
+		"@types/node": "^24.8.1"
+	}
 }

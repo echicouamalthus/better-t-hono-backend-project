@@ -1,6 +1,8 @@
-# test-hono-better-t-app
+# {{PROJECT_NAME}}
 
-This project was created with [Better-T-Stack](https://github.com/AmanVarshney01/create-better-t-stack), a modern TypeScript stack that combines Hono, ORPC, and more.
+{{PROJECT_DESCRIPTION}}
+
+Ce projet utilise une stack moderne TypeScript avec Hono, ORPC, Better Auth et plus encore.
 
 ## Features
 
@@ -19,23 +21,24 @@ First, install the dependencies:
 ```bash
 bun install
 ```
+
 ## Database Setup
 
 This project uses SQLite with Drizzle ORM.
 
 1. Start the local SQLite database:
+
 ```bash
 cd apps/server && bun db:local
 ```
 
-
 2. Update your `.env` file in the `apps/server` directory with the appropriate connection details if needed.
 
 3. Apply the schema to your database:
+
 ```bash
 bun db:push
 ```
-
 
 Then, run the development server:
 
@@ -45,12 +48,10 @@ bun dev
 
 The API is running at [http://localhost:3000](http://localhost:3000).
 
-
-
 ## Project Structure
 
 ```
-test-hono-better-t-app/
+{{PROJECT_NAME}}/
 ├── apps/
 │   └── server/      # Backend API (Hono, ORPC)
 ```
